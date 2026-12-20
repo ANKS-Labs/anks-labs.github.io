@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090c12">
+  <title>ANKS Labs — Independent Audio Development</title>
+  <meta name="description" content="Instruments virtuels, effets, firmwares et recherche indépendante en création sonore. Découvrez la collection libre et le laboratoire ANKS Labs.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#accueil" aria-label="ANKS Labs, accueil"><span>ANKS</span><small>LABS</small></a>
+      <nav aria-label="Navigation principale">
+        <a href="#free">Collection Free</a>
+        <a href="#lab">Le laboratoire</a>
+        <a href="documentation.html">Documentation</a>
+      </nav>
+      <button class="btn small solid" data-membership="general">Devenir membre</button>
+    </div>
+  </header>
+
+  <main id="accueil">
+    <section class="hero wrap">
+      <div class="hero-text">
+        <div class="kicker"><span class="signal" aria-hidden="true"></span> INDEPENDENT AUDIO DEVELOPMENT</div>
+        <h1>Le son<br>se fabrique<span class="accent">.</span></h1>
+        <p>Un laboratoire indépendant pour les musiciens, les makers et les passionnés de synthèse sonore. Explorez, expérimentez, construisez votre propre son.</p>
+        <div class="hero-actions"><a class="btn solid" href="#free">Explorer la collection gratuite</a><a class="btn outline" href="#lab">Découvrir le laboratoire</a></div>
+        <p class="fine">VST · Effets · Firmwares · Recherche</p>
+      </div>
+      <figure class="hero-art">
+        <img src="assets/hero.jpg" alt="Bannière originale ANKS Labs, avec circuits électriques et logo bleu sur fond noir">
+      </figure>
+    </section>
+
+    <section class="entry wrap" aria-label="Les deux espaces ANKS Labs">
+      <a class="entry-card free-entry" href="#free"><div><span class="micro blue">OPEN SOURCE</span><h2>FREE COLLECTION</h2><p>Des outils gratuits, des portages et des expérimentations à télécharger et à étudier.</p></div><span class="entry-price"><strong>0 $</strong><small>sans inscription</small></span></a>
+      <a class="entry-card lab-entry" href="#membership"><div><span class="micro gold">MEMBERS LAB</span><h2>LE LABORATOIRE</h2><p>Instruments avancés, moteurs sonores, sources et recherche complète.</p></div><span class="entry-price"><strong>1 $<small>/mois</small></strong><small>ou 20 $ à vie</small></span></a>
+    </section>
+
+    <section id="free" class="section wrap">
+      <div class="section-heading">
+        <div><span class="micro blue">FREE COLLECTION</span><h2>À télécharger librement.</h2><p>Une sélection d'outils simples, de créations et de contributions open source.</p></div>
+        <a class="quiet-link" href="https://github.com/olivershadd-star" target="_blank" rel="noopener noreferrer">Profil GitHub</a>
+      </div>
+      <div class="filters" role="group" aria-label="Filtrer la collection gratuite">
+        <button class="filter active" data-filter="all" aria-pressed="true">Tout</button>
+        <button class="filter" data-filter="effect" aria-pressed="false">Plugins &amp; effets</button>
+        <button class="filter" data-filter="port" aria-pressed="false">Portages</button>
+        <button class="filter" data-filter="firmware" aria-pressed="false">Firmwares</button>
+      </div>
+      <div class="featured-grid" id="free-featured"></div>
+      <div class="projects free-grid" id="free-projects"></div>
+      <div class="callout"><div><h3>Des outils gratuits, pas des versions bridées.</h3><p>Les créations communautaires conservent leurs licences, leurs crédits et leur code source ouvert.</p></div><a class="btn outline small" href="#research">Découvrir notre démarche</a></div>
+    </section>
+
+    <section class="lab-section" id="lab">
+      <div class="wrap section">
+        <div class="section-heading"><div><span class="micro gold">MEMBERS LAB</span><h2>Entrez dans le laboratoire.</h2><p>Une collection d'instruments originaux, de moteurs et d'expérimentations, développée pour l'électronique et le sound design.</p></div><button class="quiet-link" data-membership="general">Accès membre</button></div>
+        <div class="lab-feature">
+          <div class="lab-feature-copy"><span class="micro gold">INSTRUMENT PHARE</span><h3>MODULAR</h3><p>Un instrument hybride pour expérimenter, sculpter et transformer la matière sonore. Synthèse, résonance, modulation et séquençage au service du home studio.</p><div class="tags"><span>Sound design</span><span>Windows / VST3</span></div><a class="btn outline" href="project.html?id=modular">Fiche détaillée</a></div>
+          <div class="feature-art"><img src="assets/modular.svg" alt="Visuel technique MODULAR d'ANKS Labs"></div>
+        </div>
+        <div class="projects members-grid" id="member-projects"></div>
+        <p class="fine note">Découvrez les fiches des instruments et leurs aperçus. Les téléchargements, sources et guides réservés aux membres seront accessibles une fois le système d’adhésion configuré.</p>
+      </div>
+    </section>
+
+    <section id="research" class="section wrap">
+      <div class="section-heading"><div><span class="micro blue">RESEARCH &amp; DOCUMENTATION</span><h2>Comprendre avant de créer.</h2><p>Des ressources pour apprendre, explorer et développer les instruments de demain.</p></div></div>
+      <div class="research-grid">
+        <article class="research-card"><div class="book-decoration free-book"><span>ANKS</span><strong>FIELD<br>NOTES</strong><span>RECHERCHE APPLIQUÉE</span></div><div class="research-copy"><span class="micro blue">ACCÈS LIBRE</span><h3>Les méthodes</h3><p>Des guides synthétiques pour découvrir notre approche du développement audio, de la synthèse et de l'expérimentation.</p><a class="quiet-link" href="documentation.html#free-docs">Consulter la documentation libre</a></div></article>
+        <article class="research-card"><div class="book-decoration lab-book"><span>ANKS</span><strong>SOUND<br>ARCHIVE</strong><span>ENCYCLOPÉDIES &amp; CORPUS</span></div><div class="research-copy"><span class="micro gold">RÉSERVÉ AUX MEMBRES</span><h3>La bibliothèque de recherche</h3><p>Les volumes complets : techno, hardcore, electro, IDM, ambient, synthèse et psychoacoustique. Des corpus documentaires exploitables avec les assistants IA.</p><a class="quiet-link" href="documentation.html#member-docs">Explorer la bibliothèque</a></div></article>
+      </div>
+    </section>
+
+    <section id="membership" class="section wrap membership">
+      <div class="membership-intro"><span class="micro gold">GITHUB SPONSORS</span><h2>Une contribution.<br>Tout le laboratoire.</h2><p>Deux façons de soutenir ANKS Labs. Les mêmes ressources, les mêmes créations et les mêmes possibilités d'exploration.</p><p class="fine">GitHub Sponsors : ouverture prochaine. Les offres seront activées après validation et configuration des accès.</p></div>
+      <article class="pricing"><span class="micro">MONTHLY MEMBER</span><h3>1 $<small> / mois</small></h3><p>Accès aux contenus membres tant que la contribution est active.</p><button class="btn outline full" data-membership="monthly">Choisir mensuel</button></article>
+      <article class="pricing lifetime"><span class="micro gold">LIFETIME MEMBER</span><h3>20 $<small> une fois</small></h3><p>Une contribution unique pour un accès permanent au laboratoire.</p><button class="btn solid full" data-membership="lifetime">Choisir à vie</button></article>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#accueil"><span>ANKS</span><small>LABS</small></a><p>Independent Sound Research &amp; Development</p><a href="https://github.com/olivershadd-star" target="_blank" rel="noopener noreferrer">GitHub</a><span class="fine">ANKS Labs · 2026</span></div></footer>
+
+  <dialog id="member-dialog">
+    <form method="dialog" class="dialog-close"><button type="submit" class="close" aria-label="Fermer">×</button></form>
+    <div class="dialog-content"><span class="micro gold">MEMBERS LAB</span><h2 id="dialog-title">Devenir membre</h2><p id="dialog-copy">Le paiement GitHub Sponsors et la gestion des droits doivent encore être configurés.</p><p class="fine" id="dialog-status">Les adhésions ne sont pas encore ouvertes.</p><a class="btn outline full" id="dialog-link" href="https://github.com/olivershadd-star" target="_blank" rel="noopener noreferrer">Voir le profil GitHub ANKS Labs</a></div>
+  </dialog>
+  <script src="projects.js"></script>
+  <script src="membership-config.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
